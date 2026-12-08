@@ -16,7 +16,8 @@ Prometheus, Grafana
 
 ## Roadmap
 - [ ] ETL script with unit tests
-- [ ] Dockerize with docker-compose
+## How to Run Locally
+    docker compose up --build
 - [ ] CI/CD with GitHub Actions
 - [ ] Infrastructure with Terraform (EC2, S3)
 - [ ] Kubernetes CronJob on Minikube
