@@ -15,10 +15,12 @@ Python, PostgreSQL, Docker, GitHub Actions, Terraform, AWS, Kubernetes,
 Prometheus, Grafana
 
 ## Roadmap
-- [ ] ETL script with unit tests
-## How to Run Locally
-    docker compose up --build
+- [X] ETL script with unit tests
+- [x] Dockerize with docker-compose
 - [ ] CI/CD with GitHub Actions
 - [ ] Infrastructure with Terraform (EC2, S3)
 - [ ] Kubernetes CronJob on Minikube
 - [ ] Monitoring with Prometheus and Grafana
+
+## How to Run Locally
+    docker compose up --build
