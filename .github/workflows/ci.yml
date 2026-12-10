@@ -47,6 +47,15 @@ jobs:
           ignore-unfixed: true
           exit-code: "0"
 
+      - name: Check secrets are set
+        if: github.ref == 'refs/heads/main'
+        env:
+          DH_USER: ${{ secrets.DOCKERHUB_USERNAME }}
+          DH_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          [ -n "$DH_USER" ] && echo "USERNAME is set" || echo "USERNAME is EMPTY"
+          [ -n "$DH_TOKEN" ] && echo "TOKEN is set" || echo "TOKEN is EMPTY"
+
       - name: Log in to Docker Hub
         if: github.ref == 'refs/heads/main'
         uses: docker/login-action@v3
